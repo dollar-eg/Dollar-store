@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dollar</title>
+<style>
+body{margin:0;background:#1a1b26;color:#fff;font-family:Georgia,serif;text-align:center}
+.led{background:#000;color:#f5c518;padding:8px 0;letter-spacing:4px;font-size:14px;overflow:hidden;white-space:nowrap}
+.led span{display:inline-block;padding-left:100%;animation:run 18s linear infinite}
+@keyframes run{to{transform:translateX(-100%)}}
+.cover{width:100%;display:block}
+.logo{width:320px;border-radius:50%;margin-top:-60px;position:relative}
+.tag{color:#f5c518;font-style:italic;font-size:26px;font-weight:bold;margin:18px 0 40px}
+h2{font-size:30px;margin:0 0 24px}
+h2 i{color:#f5c518}
+.cats{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
+.card{width:110px;padding:22px 10px;border:1px solid #444;border-radius:12px;background:rgba(255,255,255,.06);font-weight:bold;font-size:14px;transition:transform .15s,box-shadow .3s,border-color .3s;cursor:pointer}
+.card:hover{border-color:#f5c518!important;box-shadow:0 0 18px #f5c518!important}
+.card svg{display:block;margin:0 auto 10px;filter:drop-shadow(1px 1px 0 #8a6a14) drop-shadow(2px 2px 0 #6b500d) drop-shadow(3px 3px 0 #4a3608) drop-shadow(5px 8px 6px rgba(0,0,0,.7))}
+.wa{display:inline-block;background:#25d366;color:#fff;text-decoration:none;padding:12px 26px;border-radius:8px;font-weight:bold;margin-bottom:50px;transition:.3s}
+.wa:hover{background:#f5c518!important;color:#000!important}
+</style>
+</head>
+<body>
+<div class="led"><span>NEW DROP ✦ PREMIUM QUALITY ✦ LIMITED PIECES ✦ DOLLAR ✦ NEW DROP ✦ PREMIUM QUALITY ✦ LIMITED PIECES ✦ DOLLAR</span></div>
+<img class="cover" src="cover.jpeg">
+<img class="logo" src="logo.png.jpeg">
+<div class="tag" dir="ltr">Wear the Money. Own the Style.</div>
+<h2>Explore <i>Categories</i></h2>
+<div class="cats">
+<div class="card"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2C9.5 2 8 3.5 8 5.5L4 7L2 18L6 18.5L6.5 21H17.5L18 18.5L22 18L20 7L16 5.5C16 3.5 14.5 2 12 2Z"/><path d="M8 5.5C9 9.5 15 9.5 16 5.5"/><path d="M10.5 9.5V13.5M13.5 9.5V13.5"/><path d="M8 15H16L17 19.5H7Z"/></svg>Hoodies</div>
+<div class="card"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3H16L17 21H13L12 9L11 21H7Z"/><path d="M8 6H16"/></svg>Pants</div>
+<div class="card"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3L2 7L5 11L7 10V21H17V10L19 11L22 7L16 3C15 5 9 5 8 3Z"/></svg>T-Shirts</div>
+<div class="card"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#f5c518" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 3L2 7V19H6V21H18V19H22V7L16 3L12 8Z"/><path d="M12 8V21"/><path d="M6 19V10M18 19V10"/></svg>Jackets</div>
+</div>
+<a class="wa" href="https://wa.me/201003619786">اطلب على واتساب</a>
+<script>
+document.querySelectorAll('.card').forEach(function(c){
+c.addEventListener('mousemove',function(e){
+var r=c.getBoundingClientRect();
+var x=(e.clientX-r.left)/r.width-.5;
+var y=(e.clientY-r.top)/r.height-.5;
+c.style.transform='perspective(500px) rotateY('+(x*30)+'deg) rotateX('+(-y*30)+'deg) scale(1.08)';
+});
+c.addEventListener('mouseleave',function(){c.style.transform='';});
+});
+</script>
+</body>
+</html>
